@@ -1,16 +1,73 @@
-# React + Vite
+# 📝 My Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant note-taking application built with React and Redux.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ✅ Create new notes with title and content
+- ✅ Edit existing notes via modal window
+- ✅ Delete notes with confirmation
+- ✅ Responsive grid layout
+- ✅ Form validation
+- ✅ Redux state management
+- ✅ Beautiful UI with smooth animations
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** - UI library
+- **Redux** - State management
+- **CSS Modules** - Styling
+- **Vite** - Build tool
 
-## Expanding the ESLint configuration
+## 📸 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Main Interface
+
+![Main Interface](./screenshot.png)
+
+### Edit Note Modal
+
+![Edit Modal](./screenshot1.png)
+
+## 📁 Project Structure
+
+```
+src/
+├── components/
+│   ├── header/          # App header
+│   ├── main/            # Main container
+│   ├── noteForm/        # Form to create notes
+│   ├── noteList/        # List of all notes
+│   ├── noteItem/        # Single note card
+│   ├── editNoteModal/   # Modal for editing notes
+│   └── ui/              # Reusable UI components
+│       ├── button/
+│       ├── input/
+│       ├── textArea/
+│       └── modal/
+├── redux/
+│   ├── actions.js       # Redux actions
+│   ├── reducer.js       # Redux reducer
+│   └── store.js         # Redux store
+└── App.jsx              # Root component
+```
+
+## 🎨 Features in Detail
+
+### Create Notes
+
+- Fill in the title and content fields
+- Click "Add Note" to save
+- Form validation ensures no empty notes
+
+### Edit Notes
+
+- Click "Edit" button on any note
+- Modal window opens with current note data
+- Modify and save changes
+- Click outside or press "Cancel" to close without saving
+
+### Delete Notes
+
+- Click "Delete" button on any note
+- Confirmation dialog prevents accidental deletion

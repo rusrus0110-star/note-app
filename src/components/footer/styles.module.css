@@ -1,0 +1,17 @@
+.footer {
+  background: #2d3748;
+  color: #a0aec0;
+  padding: 20px;
+  margin-top: auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.text {
+  margin: 0;
+  font-size: 14px;
+}

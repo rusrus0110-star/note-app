@@ -1,0 +1,66 @@
+.noteItem {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  width: 100%;
+}
+
+.noteItem:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.noteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.noteTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  word-break: break-word;
+}
+
+.noteDate {
+  font-size: 12px;
+  color: #999;
+  white-space: nowrap;
+}
+
+.noteContent {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.noteActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .noteHeader {
+    flex-direction: column;
+  }
+
+  .noteActions {
+    width: 100%;
+  }
+
+  .noteActions button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,11 @@
+.main {
+  flex: 1;
+  padding: 30px 20px;
+  background: linear-gradient(to bottom, #f7fafc, #edf2f7);
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
