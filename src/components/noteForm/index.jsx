@@ -40,7 +40,7 @@ const NoteForm = () => {
       }),
     );
 
-    // Сбрасываем форму после успешного добавления
+   
     setTitle("");
     setContent("");
     setErrors({});
@@ -48,7 +48,7 @@ const NoteForm = () => {
 
   const handleTitleChange = (e) => {
     setTitle(e.target.value);
-    // Убираем ошибку когда пользователь начинает печатать
+    
     if (errors.title) {
       setErrors((prev) => ({ ...prev, title: "" }));
     }
@@ -56,7 +56,7 @@ const NoteForm = () => {
 
   const handleContentChange = (e) => {
     setContent(e.target.value);
-    // Убираем ошибку когда пользователь начинает печатать
+  
     if (errors.content) {
       setErrors((prev) => ({ ...prev, content: "" }));
     }
